@@ -18,7 +18,7 @@ import { UserProvider } from "./context/UserContext";
 import { ProductProvider } from "./context/ProductContext";
 import { CartProvider } from "./context/CartContext";
 
-export const server = "https://ecomerceapp-backend-2.onrender.com";
+export const server = "https://ecomerceapp-backend-3.onrender.com";
 
 export const categories = [
   "smartphone",
